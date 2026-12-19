@@ -1,0 +1,3 @@
+# Drop compiled $3 PDF study guides in this folder.
+# Filename convention: lowercase-slug.pdf (letters, numbers, hyphens, dots, underscores only).
+# Reference each file in public/data/packs.json as "./pdfs/lowercase-slug.pdf".

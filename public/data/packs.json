@@ -1,0 +1,92 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-19",
+  "storeTitle": "Primechess Weekly 3-Pack Vault",
+  "defaultPriceUsd": 3,
+  "packs": [
+    {
+      "id": "stafford-gambit-kills",
+      "title": "Stafford Gambit: Queen Sacrifice Kills",
+      "subtitle": "Bite-sized cheat sheet covering the lethal Nxe4 queen bait and Bxf2+ mating net.",
+      "category": "traps",
+      "priceUsd": 3,
+      "pages": 16,
+      "linesCount": 10,
+      "level": "800–1600 Elo",
+      "status": "available",
+      "updatedAt": "2026-12-19",
+      "fen": "r1bqk2r/ppp2ppp/2p5/2b3B1/4n3/3P4/PPP2PPP/RN1QKB1R",
+      "flipped": true,
+      "highlightSquares": ["e4", "g5"],
+      "arrow": { "from": "f6", "to": "e4", "tone": "brilliant" },
+      "badge": { "square": "e4", "annotation": "brilliant" },
+      "keyMove": "6... Nxe4!!",
+      "keyTakeaway": "Leaves the Black queen hanging on d8 because 7. Bxd8?? runs straight into 7... Bxf2+ 8. Ke2 Bg4#.",
+      "includes": [
+        "Complete 6. Bg5?? Nxe4!! forced mate line",
+        "Answers to 5. d3, 5. Nc3, and 5. Be2 setups",
+        "Common blunders to punish in blitz & bullet",
+        "One-page pattern drill checklist"
+      ],
+      "sourceShortTitle": "Stafford Gambit 8-Move Queen Sacrifice Trap",
+      "pdfPath": "",
+      "buyUrl": ""
+    },
+    {
+      "id": "englund-gambit-traps",
+      "title": "Englund Gambit: 8-Move Trap Guide",
+      "subtitle": "Every forcing response after 1. d4 e5, including the classic c3 bishop pin and Qc1# mate.",
+      "category": "traps",
+      "priceUsd": 3,
+      "pages": 14,
+      "linesCount": 8,
+      "level": "700–1500 Elo",
+      "status": "available",
+      "updatedAt": "2026-12-12",
+      "fen": "r1b1k1nr/pppp1ppp/2n5/4P3/1b6/2B2N2/PqP1PPPP/RN1QKB1R",
+      "flipped": true,
+      "highlightSquares": ["b4", "c3"],
+      "arrow": { "from": "f8", "to": "b4", "tone": "brilliant" },
+      "badge": { "square": "b4", "annotation": "brilliant" },
+      "keyMove": "6... Bb4!!",
+      "keyTakeaway": "Pins the c3 bishop directly to White's king and threatens both Bxc3 and immediate back-rank mate on c1.",
+      "includes": [
+        "Core 1. d4 e5 2. dxe5 Nc6 3. Nf3 Qe7 sequence",
+        "The exact refutation when White plays 6. Bc3??",
+        "Safe sidelines for Black when White avoids the trap",
+        "Printable move-by-move summary sheet"
+      ],
+      "sourceShortTitle": "The Englund Gambit 8-Move Checkmate Trap",
+      "pdfPath": "",
+      "buyUrl": ""
+    },
+    {
+      "id": "punish-early-queen",
+      "title": "Destroy Early Queen Qh5 & Scholar's Mate",
+      "subtitle": "Turn passive defense into instant tempo attacks against 2. Qh5 and 2. Bc4 spammers.",
+      "category": "openings",
+      "priceUsd": 3,
+      "pages": 12,
+      "linesCount": 7,
+      "level": "500–1300 Elo",
+      "status": "available",
+      "updatedAt": "2026-12-05",
+      "fen": "r1bqkb1r/pppp1p1p/5np1/4p3/2BnP3/3P1Q2/PPP2PPP/RNB1K1NR",
+      "flipped": true,
+      "highlightSquares": ["d4", "f3", "c2"],
+      "arrow": { "from": "c6", "to": "d4", "tone": "brilliant" },
+      "badge": { "square": "d4", "annotation": "best" },
+      "keyMove": "5... Nd4!",
+      "keyTakeaway": "Defend e5 with Nc6, kick with g6, develop Nf6, and punish the overextended queen with a decisive c2/f3 fork.",
+      "includes": [
+        "Step-by-step defense against 2. Qh5 and 2. Qf3",
+        "Why 3... g6 beats premature knight jumps",
+        "Tactical forks on c2 and tempo grabs with d5",
+        "5 quick checklist rules for early queen attacks"
+      ],
+      "sourceShortTitle": "How to Destroy Early Queen Qh5 Scholar's Mate",
+      "pdfPath": "",
+      "buyUrl": ""
+    }
+  ]
+}
