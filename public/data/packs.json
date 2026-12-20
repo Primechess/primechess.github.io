@@ -1,9 +1,47 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19",
+  "updatedAt": "2026-12-20",
   "storeTitle": "Primechess Weekly 3-Pack Vault",
   "defaultPriceUsd": 3,
   "packs": [
+    {
+      "id": "siberian-trap",
+      "title": "Chess Workbook #01: The Siberian Trap",
+      "subtitle": "Smith-Morra Gambit trap where Black mates on h2 after one defensive slip.",
+      "category": "traps",
+      "priceUsd": 3,
+      "pages": 5,
+      "linesCount": 1,
+      "level": "Beginner–Intermediate",
+      "status": "available",
+      "updatedAt": "2026-12-20",
+      "fen": "r1b1kb1r/ppqp1ppp/2n1p3/8/2B1P1n1/2N2N1P/PP2QPP1/R1B2RK1",
+      "flipped": true,
+      "highlightSquares": [
+        "h3",
+        "h2"
+      ],
+      "arrow": {
+        "from": "c6",
+        "to": "d4",
+        "tone": "brilliant"
+      },
+      "badge": {
+        "square": "d4",
+        "annotation": "brilliant"
+      },
+      "keyMove": "9... Nd4!!",
+      "keyTakeaway": "After 9. h3?? the knight deflects White's f3 knight, and 10. Nxd4 Qh2# ends it. 9. Rd1! was the fix.",
+      "includes": [
+        "Full move-by-move Stockfish breakdown to checkmate",
+        "Why 9. h3?? loses and what to play instead",
+        "Coach tips on deflection tactics",
+        "5-question blunder-prevention checklist"
+      ],
+      "sourceShortTitle": "The Siberian Trap",
+      "pdfPath": "",
+      "buyUrl": "https://chessmaster3848.gumroad.com/l/siberian-trap"
+    },
     {
       "id": "stafford-gambit-kills",
       "title": "Stafford Gambit: Queen Sacrifice Kills",
@@ -17,9 +55,19 @@
       "updatedAt": "2026-12-19",
       "fen": "r1bqk2r/ppp2ppp/2p5/2b3B1/4n3/3P4/PPP2PPP/RN1QKB1R",
       "flipped": true,
-      "highlightSquares": ["e4", "g5"],
-      "arrow": { "from": "f6", "to": "e4", "tone": "brilliant" },
-      "badge": { "square": "e4", "annotation": "brilliant" },
+      "highlightSquares": [
+        "e4",
+        "g5"
+      ],
+      "arrow": {
+        "from": "f6",
+        "to": "e4",
+        "tone": "brilliant"
+      },
+      "badge": {
+        "square": "e4",
+        "annotation": "brilliant"
+      },
       "keyMove": "6... Nxe4!!",
       "keyTakeaway": "Leaves the Black queen hanging on d8 because 7. Bxd8?? runs straight into 7... Bxf2+ 8. Ke2 Bg4#.",
       "includes": [
@@ -45,9 +93,19 @@
       "updatedAt": "2026-12-12",
       "fen": "r1b1k1nr/pppp1ppp/2n5/4P3/1b6/2B2N2/PqP1PPPP/RN1QKB1R",
       "flipped": true,
-      "highlightSquares": ["b4", "c3"],
-      "arrow": { "from": "f8", "to": "b4", "tone": "brilliant" },
-      "badge": { "square": "b4", "annotation": "brilliant" },
+      "highlightSquares": [
+        "b4",
+        "c3"
+      ],
+      "arrow": {
+        "from": "f8",
+        "to": "b4",
+        "tone": "brilliant"
+      },
+      "badge": {
+        "square": "b4",
+        "annotation": "brilliant"
+      },
       "keyMove": "6... Bb4!!",
       "keyTakeaway": "Pins the c3 bishop directly to White's king and threatens both Bxc3 and immediate back-rank mate on c1.",
       "includes": [
@@ -57,34 +115,6 @@
         "Printable move-by-move summary sheet"
       ],
       "sourceShortTitle": "The Englund Gambit 8-Move Checkmate Trap",
-      "pdfPath": "",
-      "buyUrl": ""
-    },
-    {
-      "id": "punish-early-queen",
-      "title": "Destroy Early Queen Qh5 & Scholar's Mate",
-      "subtitle": "Turn passive defense into instant tempo attacks against 2. Qh5 and 2. Bc4 spammers.",
-      "category": "openings",
-      "priceUsd": 3,
-      "pages": 12,
-      "linesCount": 7,
-      "level": "500–1300 Elo",
-      "status": "available",
-      "updatedAt": "2026-12-05",
-      "fen": "r1bqkb1r/pppp1p1p/5np1/4p3/2BnP3/3P1Q2/PPP2PPP/RNB1K1NR",
-      "flipped": true,
-      "highlightSquares": ["d4", "f3", "c2"],
-      "arrow": { "from": "c6", "to": "d4", "tone": "brilliant" },
-      "badge": { "square": "d4", "annotation": "best" },
-      "keyMove": "5... Nd4!",
-      "keyTakeaway": "Defend e5 with Nc6, kick with g6, develop Nf6, and punish the overextended queen with a decisive c2/f3 fork.",
-      "includes": [
-        "Step-by-step defense against 2. Qh5 and 2. Qf3",
-        "Why 3... g6 beats premature knight jumps",
-        "Tactical forks on c2 and tempo grabs with d5",
-        "5 quick checklist rules for early queen attacks"
-      ],
-      "sourceShortTitle": "How to Destroy Early Queen Qh5 Scholar's Mate",
       "pdfPath": "",
       "buyUrl": ""
     }
