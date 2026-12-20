@@ -5,9 +5,9 @@
   "defaultPriceUsd": 3,
   "packs": [
     {
-      "id": "siberian-trap",
-      "title": "Chess Workbook #01: The Siberian Trap",
-      "subtitle": "Smith-Morra Gambit trap where Black mates on h2 after one defensive slip.",
+      "id": "refuting-early-qh5-attacks",
+      "title": "Chess Workbook #03: Refuting Early Qh5 Attacks",
+      "subtitle": "Punish early queen moves with central counterplay and tactics",
       "category": "traps",
       "priceUsd": 3,
       "pages": 5,
@@ -15,108 +15,108 @@
       "level": "Beginner–Intermediate",
       "status": "available",
       "updatedAt": "2026-12-20",
-      "fen": "r1b1kb1r/ppqp1ppp/2n1p3/8/2B1P1n1/2N2N1P/PP2QPP1/R1B2RK1",
+      "fen": "r3kb1r/ppp2p1p/6p1/3Pp3/2Bnn1Pq/8/PPPP3P/RNBQ1KNR",
       "flipped": true,
+      "keyMove": "10... Qf2#",
+      "keyTakeaway": "Punish early queen attacks by developing with tempo, striking in the center, and launching direct counterattacks.",
+      "includes": [
+        "Step-by-step move narration and engine eval analysis",
+        "Tactical refutation of early Qh5 attack lines",
+        "Key general checklist for tactical decision making",
+        "Practical tips for handling aggressive early queen play"
+      ],
+      "sourceShortTitle": "Refuting Early Qh5 Attacks",
+      "pdfPath": "",
+      "buyUrl": "https://chessmaster3848.gumroad.com/l/refuting-early-qh5-attacks",
       "highlightSquares": [
-        "h3",
-        "h2"
+        "h4",
+        "f2"
       ],
       "arrow": {
-        "from": "c6",
-        "to": "d4",
+        "from": "h4",
+        "to": "f2",
         "tone": "brilliant"
       },
       "badge": {
-        "square": "d4",
+        "square": "f2",
         "annotation": "brilliant"
-      },
-      "keyMove": "9... Nd4!!",
-      "keyTakeaway": "After 9. h3?? the knight deflects White's f3 knight, and 10. Nxd4 Qh2# ends it. 9. Rd1! was the fix.",
+      }
+    },
+    {
+      "id": "albin-underpromotion-trap",
+      "title": "Chess Workbook #02: The Albin Underpromotion Trap",
+      "subtitle": "Albin Countergambit: Black wins White's queen with a knight underpromotion",
+      "category": "traps",
+      "priceUsd": 3,
+      "pages": 5,
+      "linesCount": 1,
+      "level": "Beginner–Intermediate",
+      "status": "available",
+      "updatedAt": "2026-12-20",
+      "fen": "rn1qk1nr/ppp2ppp/8/4P3/1BP3b1/8/PP3KPP/RN1Q1BR1",
+      "flipped": true,
+      "keyMove": "9... Qxd1",
+      "keyTakeaway": "Underpromoting with check prevents queen exchanges and sets up a fatal skewer against an exposed king.",
       "includes": [
-        "Full move-by-move Stockfish breakdown to checkmate",
-        "Why 9. h3?? loses and what to play instead",
-        "Coach tips on deflection tactics",
-        "5-question blunder-prevention checklist"
+        "Step-by-step move narrations from 3... d4 to 9... Qxd1",
+        "Concrete engine analysis of White's decisive error 6. Bxb4??",
+        "Tactical breakdown of the knight underpromotion and queen skewer",
+        "A 5-point blunder-prevention checklist for your games"
+      ],
+      "sourceShortTitle": "The Albin Underpromotion Trap",
+      "pdfPath": "",
+      "buyUrl": "https://chessmaster3848.gumroad.com/l/albin-underpromotion-trap",
+      "highlightSquares": [
+        "d8",
+        "d1"
+      ],
+      "arrow": {
+        "from": "d8",
+        "to": "d1",
+        "tone": "brilliant"
+      },
+      "badge": {
+        "square": "d1",
+        "annotation": "brilliant"
+      }
+    },
+    {
+      "id": "siberian-trap",
+      "title": "Chess Workbook #01: The Siberian Trap",
+      "subtitle": "Smith-Morra Gambit: Black punishes a mistake with a swift checkmate",
+      "category": "traps",
+      "priceUsd": 3,
+      "pages": 5,
+      "linesCount": 1,
+      "level": "Beginner–Intermediate",
+      "status": "available",
+      "updatedAt": "2026-12-20",
+      "fen": "r1b1kb1r/ppqp1ppp/4p3/8/2BNP1n1/2N4P/PP2QPP1/R1B2RK1",
+      "flipped": true,
+      "keyMove": "10... Qh2#",
+      "keyTakeaway": "Removing or deflecting the lone defender of a vital square can trigger an immediate checkmate.",
+      "includes": [
+        "Full move-by-move engine breakdown from the opening to checkmate",
+        "Clear tactical explanations of the deflection on d4",
+        "Practical coach tips and engine alternatives for White's defense",
+        "A universal 5-question blunder-prevention checklist"
       ],
       "sourceShortTitle": "The Siberian Trap",
       "pdfPath": "",
-      "buyUrl": "https://chessmaster3848.gumroad.com/l/siberian-trap"
-    },
-    {
-      "id": "stafford-gambit-kills",
-      "title": "Stafford Gambit: Queen Sacrifice Kills",
-      "subtitle": "Bite-sized cheat sheet covering the lethal Nxe4 queen bait and Bxf2+ mating net.",
-      "category": "traps",
-      "priceUsd": 3,
-      "pages": 16,
-      "linesCount": 10,
-      "level": "800–1600 Elo",
-      "status": "available",
-      "updatedAt": "2026-12-19",
-      "fen": "r1bqk2r/ppp2ppp/2p5/2b3B1/4n3/3P4/PPP2PPP/RN1QKB1R",
-      "flipped": true,
+      "buyUrl": "https://chessmaster3848.gumroad.com/l/siberian-trap",
       "highlightSquares": [
-        "e4",
-        "g5"
+        "c7",
+        "h2"
       ],
       "arrow": {
-        "from": "f6",
-        "to": "e4",
+        "from": "c7",
+        "to": "h2",
         "tone": "brilliant"
       },
       "badge": {
-        "square": "e4",
+        "square": "h2",
         "annotation": "brilliant"
-      },
-      "keyMove": "6... Nxe4!!",
-      "keyTakeaway": "Leaves the Black queen hanging on d8 because 7. Bxd8?? runs straight into 7... Bxf2+ 8. Ke2 Bg4#.",
-      "includes": [
-        "Complete 6. Bg5?? Nxe4!! forced mate line",
-        "Answers to 5. d3, 5. Nc3, and 5. Be2 setups",
-        "Common blunders to punish in blitz & bullet",
-        "One-page pattern drill checklist"
-      ],
-      "sourceShortTitle": "Stafford Gambit 8-Move Queen Sacrifice Trap",
-      "pdfPath": "",
-      "buyUrl": ""
-    },
-    {
-      "id": "englund-gambit-traps",
-      "title": "Englund Gambit: 8-Move Trap Guide",
-      "subtitle": "Every forcing response after 1. d4 e5, including the classic c3 bishop pin and Qc1# mate.",
-      "category": "traps",
-      "priceUsd": 3,
-      "pages": 14,
-      "linesCount": 8,
-      "level": "700–1500 Elo",
-      "status": "available",
-      "updatedAt": "2026-12-12",
-      "fen": "r1b1k1nr/pppp1ppp/2n5/4P3/1b6/2B2N2/PqP1PPPP/RN1QKB1R",
-      "flipped": true,
-      "highlightSquares": [
-        "b4",
-        "c3"
-      ],
-      "arrow": {
-        "from": "f8",
-        "to": "b4",
-        "tone": "brilliant"
-      },
-      "badge": {
-        "square": "b4",
-        "annotation": "brilliant"
-      },
-      "keyMove": "6... Bb4!!",
-      "keyTakeaway": "Pins the c3 bishop directly to White's king and threatens both Bxc3 and immediate back-rank mate on c1.",
-      "includes": [
-        "Core 1. d4 e5 2. dxe5 Nc6 3. Nf3 Qe7 sequence",
-        "The exact refutation when White plays 6. Bc3??",
-        "Safe sidelines for Black when White avoids the trap",
-        "Printable move-by-move summary sheet"
-      ],
-      "sourceShortTitle": "The Englund Gambit 8-Move Checkmate Trap",
-      "pdfPath": "",
-      "buyUrl": ""
+      }
     }
   ]
 }
